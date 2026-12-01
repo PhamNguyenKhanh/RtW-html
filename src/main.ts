@@ -2,7 +2,17 @@ import './style.css';
 import { GameApplication } from '@/app/GameApplication';
 import { GameSession } from '@/app/GameSession';
 import { formatDataValidationErrors, loadGameData } from '@/core/data';
+import { CORE_ASSET_MANIFEST } from '@/data/asset-manifest';
 import { DEFAULT_RAW_GAME_DATA } from '@/data/raw-sources';
+import { AssetLoader, formatAssetLoadReport } from '@/engine/AssetLoader';
+import { AssetRegistry } from '@/engine/AssetRegistry';
+import { CanvasRenderer } from '@/engine/CanvasRenderer';
+import { GameLoop } from '@/engine/GameLoop';
+import { InputManager } from '@/engine/InputManager';
+import { createDevViewportGridPass } from '@/engine/debug/DevViewportGridPass';
+import { M2TestScene } from '@/engine/debug/M2TestScene';
+import { createBrowserAssetAdapters } from '@/platform/browser/BrowserAssetLoaders';
+import { BrowserInput } from '@/platform/browser/BrowserInput';
 import { BrowserLoop } from '@/platform/browser/BrowserLoop';
 import { BrowserViewport } from '@/platform/browser/BrowserViewport';
 
@@ -28,7 +38,9 @@ function renderOverlayBanner(
   container.replaceChildren(banner);
 }
 
-function bootstrap(): GameApplication | null {
+let disposedBeforeBoot = false;
+
+async function bootstrap(): Promise<GameApplication | null> {
   const viewport = BrowserViewport.fromDocument(document);
 
   let dataResult;
@@ -60,13 +72,127 @@ function bootstrap(): GameApplication | null {
     );
   }
 
+  const assetRegistry = new AssetRegistry();
+  const assetLoader = new AssetLoader(createBrowserAssetAdapters());
+  const assetReport = await assetLoader.loadManifest(CORE_ASSET_MANIFEST, {
+    registry: assetRegistry,
+    isDev: import.meta.env.DEV,
+  });
+
+  if (disposedBeforeBoot) {
+    return null;
+  }
+
+  if (assetReport.failed.length > 0) {
+    const formattedReport = formatAssetLoadReport(assetReport);
+    console.warn(formattedReport);
+
+    if (!assetReport.requiredReady) {
+      renderOverlayBanner(
+        viewport.overlay.menu,
+        'FATAL: Required Assets Failed to Load',
+        formattedReport,
+        true,
+      );
+      return null;
+    }
+  }
+
+  const renderer = new CanvasRenderer(viewport.ctx, {
+    width: viewport.logicalWidth,
+    height: viewport.logicalHeight,
+    debugEnabled: import.meta.env.DEV,
+  });
+
+  if (import.meta.env.DEV) {
+    renderer.registerPass(
+      'debug',
+      'dev-viewport-grid',
+      createDevViewportGridPass(() => viewport.getLayout()),
+    );
+  }
+
   const app = new GameApplication(() => {
-    const loop = new BrowserLoop();
+    const inputManager = new InputManager();
+    const browserInput = new BrowserInput(inputManager, viewport);
+    const testScene = new M2TestScene({
+      assetRegistry,
+      inputManager,
+    });
+
+    const unregisterWorldPass = renderer.registerPass('world', 'm2-test-scene', (renderCtx) => {
+      testScene.renderWorld(renderCtx);
+    });
+
+    let isDevModalOpen = false;
+    const syncDevModal = (open: boolean): void => {
+      isDevModalOpen = open;
+      if (open) {
+        inputManager.setContext('modal');
+        gameLoop.pause();
+        renderOverlayBanner(
+          viewport.overlay.modal,
+          'DEV MODAL (M2 Acceptance Check)',
+          'Gameplay input is locked while this modal is open.\nPress I, B, X, or Esc to close.',
+          false,
+        );
+      } else {
+        viewport.overlay.modal.replaceChildren();
+        inputManager.setContext('gameplay');
+        gameLoop.resume();
+      }
+    };
+
+    const gameLoop = new GameLoop({
+      callbacks: {
+        onUnscaledUpdate: () => {
+          if (
+            inputManager.consumeAction('inventory') ||
+            inputManager.consumeAction('pause') ||
+            inputManager.consumeAction('back')
+          ) {
+            syncDevModal(!isDevModalOpen);
+          }
+
+          if (gameLoop.isPaused()) {
+            inputManager.endFrame();
+          }
+        },
+        onFixedUpdate: ({ unscaledDt }) => {
+          testScene.update(unscaledDt);
+          inputManager.endFrame();
+        },
+        onRender: () => {
+          renderer.renderFrame();
+        },
+      },
+    });
+
+    const loop = new BrowserLoop({
+      onVisibilityResume: () => {
+        gameLoop.resetAccumulator();
+        inputManager.releaseAll();
+      },
+    });
 
     return new GameSession({
       loop,
-      onTick: () => {
-        viewport.clearFrame();
+      listeners: [
+        viewport.createResizeListener(() => {
+          renderer.ensurePixelArtState();
+        }),
+        browserInput.createListenerRegistrar(),
+      ],
+      onTick: (deltaSeconds) => {
+        gameLoop.tick(deltaSeconds);
+      },
+      onStop: () => {
+        gameLoop.resetAccumulator();
+        inputManager.releaseAll();
+      },
+      onDispose: () => {
+        viewport.overlay.modal.replaceChildren();
+        unregisterWorldPass();
       },
     });
   });
@@ -75,9 +201,17 @@ function bootstrap(): GameApplication | null {
   return app;
 }
 
-const application = bootstrap();
+let application: GameApplication | null = null;
+void bootstrap().then((app) => {
+  if (disposedBeforeBoot) {
+    app?.dispose();
+    return;
+  }
+  application = app;
+});
 
 const handleBeforeUnload = (): void => {
+  disposedBeforeBoot = true;
   application?.dispose();
 };
 
@@ -85,6 +219,7 @@ window.addEventListener('beforeunload', handleBeforeUnload, { once: true });
 
 if (import.meta.hot) {
   import.meta.hot.dispose(() => {
+    disposedBeforeBoot = true;
     window.removeEventListener('beforeunload', handleBeforeUnload);
     application?.dispose();
   });

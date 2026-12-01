@@ -1,0 +1,1 @@
+Đọc qua tất cả cái file .md có trong docs trước khi làm bất cứ cái gì! 
