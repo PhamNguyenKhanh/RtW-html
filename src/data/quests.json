@@ -1,0 +1,29 @@
+[
+  {
+    "id": "mq_ch1_awakening",
+    "displayName": "Thức Tỉnh Sau Thảm Họa",
+    "kind": "main",
+    "chapter": 1,
+    "giverNpcId": "npc_khuong_lao",
+    "prerequisites": [],
+    "objectives": [
+      { "id": "obj_talk_khuong_lao", "type": "talk", "targetId": "npc_khuong_lao", "requiredCount": 1 }
+    ],
+    "rewardGold": 50,
+    "rewardExp": 50
+  },
+  {
+    "id": "mq_ch1_volcano_seal",
+    "displayName": "Hang Núi Lửa & Đá Khởi Nguyên I",
+    "kind": "main",
+    "chapter": 1,
+    "giverNpcId": "npc_khuong_lao",
+    "prerequisites": ["mq_ch1_awakening"],
+    "objectives": [
+      { "id": "obj_enter_volcano", "type": "enter_map", "targetId": "volcano_ch1", "requiredCount": 1 },
+      { "id": "obj_defeat_malakor", "type": "kill", "targetId": "boss_malakor", "requiredCount": 1 }
+    ],
+    "rewardGold": 500,
+    "rewardExp": 400
+  }
+]

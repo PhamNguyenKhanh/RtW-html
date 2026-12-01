@@ -1,0 +1,26 @@
+[
+  {
+    "id": "dlg_khuong_lao_intro",
+    "speakerNpcId": "npc_khuong_lao",
+    "text": "Chào mừng cháu tỉnh lại. Thiên thạch năm 2026 đã biến đổi nhiều vùng đất quanh đây.",
+    "nextNodeId": null
+  },
+  {
+    "id": "dlg_ben_intro",
+    "speakerNpcId": "npc_ben",
+    "text": "Cần rèn vũ khí hay cường hóa trang bị thì cứ mang nguyên liệu tới lò rèn của ta.",
+    "nextNodeId": null
+  },
+  {
+    "id": "dlg_iris_intro",
+    "speakerNpcId": "npc_iris",
+    "text": "Thảo dược và nấm ma lực có thể dùng tại bàn Luyện Kim để điều chế thuốc.",
+    "nextNodeId": null
+  },
+  {
+    "id": "dlg_richer_intro",
+    "speakerNpcId": "npc_richer",
+    "text": "Ta có bán thuốc cơ bản và Ngọc Khảm Nguyên Tố giúp khắc chế Boss.",
+    "nextNodeId": null
+  }
+]

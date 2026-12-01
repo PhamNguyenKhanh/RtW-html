@@ -1,0 +1,6 @@
+[
+  { "id": "npc_khuong_lao", "displayName": "Khương Lão", "mapId": "village", "dialogueId": "dlg_khuong_lao_intro", "spriteKey": "npc_khuong_lao" },
+  { "id": "npc_ben", "displayName": "Bác Ben", "mapId": "village", "dialogueId": "dlg_ben_intro", "spriteKey": "npc_ben" },
+  { "id": "npc_iris", "displayName": "Iris", "mapId": "village", "dialogueId": "dlg_iris_intro", "spriteKey": "npc_iris" },
+  { "id": "npc_richer", "displayName": "Richer", "mapId": "village", "dialogueId": "dlg_richer_intro", "spriteKey": "npc_richer" }
+]

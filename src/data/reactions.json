@@ -1,0 +1,92 @@
+[
+  {
+    "id": "vaporize",
+    "displayName": "Bốc Hơi",
+    "elements": ["fire", "water"],
+    "category": "amplifying",
+    "coefficient": 1.5,
+    "statusEffectId": null,
+    "durationSec": 0
+  },
+  {
+    "id": "melt",
+    "displayName": "Tan Chảy",
+    "elements": ["fire", "ice"],
+    "category": "amplifying",
+    "coefficient": 2.0,
+    "statusEffectId": null,
+    "durationSec": 0
+  },
+  {
+    "id": "overload",
+    "displayName": "Quá Tải",
+    "elements": ["fire", "lightning"],
+    "category": "transformative",
+    "coefficient": 3.0,
+    "statusEffectId": null,
+    "durationSec": 0
+  },
+  {
+    "id": "electrocute",
+    "displayName": "Điện Giật",
+    "elements": ["water", "lightning"],
+    "category": "transformative",
+    "coefficient": 2.0,
+    "statusEffectId": null,
+    "durationSec": 0
+  },
+  {
+    "id": "firestorm",
+    "displayName": "Bão Lửa",
+    "elements": ["fire", "wind"],
+    "category": "transformative",
+    "coefficient": 1.5,
+    "statusEffectId": "burn",
+    "durationSec": 4
+  },
+  {
+    "id": "maelstrom",
+    "displayName": "Bão Tố",
+    "elements": ["water", "wind"],
+    "category": "transformative",
+    "coefficient": 1.5,
+    "statusEffectId": null,
+    "durationSec": 0
+  },
+  {
+    "id": "blizzard",
+    "displayName": "Bão Tuyết",
+    "elements": ["ice", "wind"],
+    "category": "transformative",
+    "coefficient": 1.5,
+    "statusEffectId": "slow",
+    "durationSec": 4
+  },
+  {
+    "id": "thunderstorm",
+    "displayName": "Bão Sét",
+    "elements": ["lightning", "wind"],
+    "category": "transformative",
+    "coefficient": 1.5,
+    "statusEffectId": "res_down",
+    "durationSec": 8
+  },
+  {
+    "id": "superconduct",
+    "displayName": "Siêu Dẫn",
+    "elements": ["ice", "lightning"],
+    "category": "transformative",
+    "coefficient": 1.5,
+    "statusEffectId": "def_down",
+    "durationSec": 8
+  },
+  {
+    "id": "freeze",
+    "displayName": "Đóng Băng",
+    "elements": ["water", "ice"],
+    "category": "crowd_control",
+    "coefficient": 0,
+    "statusEffectId": "freeze",
+    "durationSec": 3
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "id": "village",
+    "displayName": "Ngôi Làng",
+    "widthTiles": 30,
+    "heightTiles": 20,
+    "isSafeZone": true,
+    "portals": [
+      { "id": "portal_village_to_volcano", "targetMapId": "volcano_ch1", "x": 28, "y": 10, "targetX": 2, "targetY": 10 },
+      { "id": "portal_village_to_water", "targetMapId": "water_ch2", "x": 15, "y": 18, "targetX": 2, "targetY": 10 },
+      { "id": "portal_village_to_ice", "targetMapId": "ice_forest_ch3", "x": 15, "y": 1, "targetX": 2, "targetY": 10 }
+    ],
+    "enemyGroupIds": []
+  },
+  {
+    "id": "volcano_ch1",
+    "displayName": "Hang Núi Lửa",
+    "widthTiles": 40,
+    "heightTiles": 25,
+    "isSafeZone": false,
+    "portals": [
+      { "id": "portal_volcano_to_village", "targetMapId": "village", "x": 1, "y": 10, "targetX": 27, "targetY": 10 }
+    ],
+    "enemyGroupIds": ["pyro_slime", "demon_bat", "dark_sorcerer", "lesser_demon", "flame_elemental"]
+  },
+  {
+    "id": "water_ch2",
+    "displayName": "Đầm Lầy Thủy Cung",
+    "widthTiles": 40,
+    "heightTiles": 25,
+    "isSafeZone": false,
+    "portals": [
+      { "id": "portal_water_to_village", "targetMapId": "village", "x": 1, "y": 10, "targetX": 15, "targetY": 17 }
+    ],
+    "enemyGroupIds": ["hydro_slime", "skeleton_swordsman", "skeleton_archer", "swamp_hydra"]
+  },
+  {
+    "id": "ice_forest_ch3",
+    "displayName": "Rừng Băng Giá",
+    "widthTiles": 40,
+    "heightTiles": 25,
+    "isSafeZone": false,
+    "portals": [
+      { "id": "portal_ice_to_village", "targetMapId": "village", "x": 1, "y": 10, "targetX": 15, "targetY": 2 }
+    ],
+    "enemyGroupIds": ["cryo_slime", "frost_wolf", "glacier_bear", "ancient_stone_golem"]
+  }
+]

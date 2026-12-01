@@ -1,0 +1,42 @@
+{
+  "tileSize": 48,
+  "viewportWidth": 960,
+  "viewportHeight": 540,
+  "fixedFps": 60,
+  "dash": {
+    "manaCost": 15,
+    "durationSec": 0.18,
+    "iFrameSec": 0.3,
+    "perfectDodgeWindowSec": 0.1,
+    "bulletTimeSec": 1.5,
+    "bulletTimeWorldScale": 0.25,
+    "perfectDodgeManaRestoreRatio": 0.1,
+    "perfectDodgeNextCritBonus": 0.2
+  },
+  "elemental": {
+    "markDurationSec": 8.0,
+    "skillAttackBuffSec": 3.0,
+    "levelBaseDmgStart": 15,
+    "levelBaseDmgPerLevel": 5
+  },
+  "survival": {
+    "startingLives": 3,
+    "deathEnemyHpPerDeath": 0.15,
+    "deathEnemyAtkPerDeath": 0.15,
+    "dayDurationRealSec": 720,
+    "dayStartHour": 7,
+    "dayHpPerDay": 0.02,
+    "dayAtkPerDay": 0.015,
+    "normalDayScalingCap": 1.0
+  },
+  "inventory": {
+    "slots": 36,
+    "maxStack": 99
+  },
+  "enhancement": {
+    "maxLevel": 15,
+    "guaranteedUntilLevel": 5,
+    "destroyOnFail": false,
+    "downgradeOnFail": false
+  }
+}

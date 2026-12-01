@@ -1,0 +1,5 @@
+[
+  { "id": "arm_recruit_iron", "itemId": "arm_recruit_iron", "displayName": "Giáp Sắt Tân Binh", "baseDef": 20, "bonusHp": 40 },
+  { "id": "arm_sage_cloak", "itemId": "arm_sage_cloak", "displayName": "Áo Choàng Hiền Giả", "baseDef": 60, "bonusHp": 140 },
+  { "id": "arm_mythic", "itemId": "arm_mythic", "displayName": "Giáp Thần Thoại", "baseDef": 120, "bonusHp": 300 }
+]

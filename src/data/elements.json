@@ -1,0 +1,8 @@
+[
+  { "id": "fire", "displayName": "Hỏa", "isElemental": true },
+  { "id": "water", "displayName": "Thủy", "isElemental": true },
+  { "id": "ice", "displayName": "Băng", "isElemental": true },
+  { "id": "lightning", "displayName": "Lôi", "isElemental": true },
+  { "id": "wind", "displayName": "Phong", "isElemental": true },
+  { "id": "physical", "displayName": "Vật Lý", "isElemental": false }
+]

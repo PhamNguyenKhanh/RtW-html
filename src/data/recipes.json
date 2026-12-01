@@ -1,0 +1,98 @@
+[
+  {
+    "id": "rcp_potion_hp",
+    "displayName": "Thuốc Hồi Máu",
+    "station": "alchemy",
+    "inputs": [
+      { "itemId": "healing_herb", "quantity": 2 },
+      { "itemId": "crystal_dew", "quantity": 1 },
+      { "itemId": "slime_essence", "quantity": 1 }
+    ],
+    "output": { "itemId": "potion_hp", "quantity": 1 },
+    "goldCost": 10
+  },
+  {
+    "id": "rcp_potion_mp",
+    "displayName": "Thuốc Hồi Mana",
+    "station": "alchemy",
+    "inputs": [
+      { "itemId": "mana_mushroom", "quantity": 2 },
+      { "itemId": "crystal_dew", "quantity": 1 },
+      { "itemId": "meteor_shard", "quantity": 1 }
+    ],
+    "output": { "itemId": "potion_mp", "quantity": 1 },
+    "goldCost": 10
+  },
+  {
+    "id": "rcp_potion_guard",
+    "displayName": "Thuốc Vệ Sĩ",
+    "station": "alchemy",
+    "inputs": [
+      { "itemId": "raw_iron_ore", "quantity": 3 },
+      { "itemId": "crystal_dew", "quantity": 2 },
+      { "itemId": "meteor_shard", "quantity": 1 }
+    ],
+    "output": { "itemId": "potion_guard", "quantity": 1 },
+    "goldCost": 25
+  },
+  {
+    "id": "rcp_elixir_rebirth",
+    "displayName": "Dược Thủy Tái Sinh",
+    "station": "alchemy",
+    "inputs": [
+      { "itemId": "potion_hp", "quantity": 3 },
+      { "itemId": "potion_mp", "quantity": 2 },
+      { "itemId": "crystal_dew", "quantity": 5 }
+    ],
+    "output": { "itemId": "elixir_rebirth", "quantity": 1 },
+    "goldCost": 60
+  },
+  {
+    "id": "rcp_wpn_hellfire_bow",
+    "displayName": "Cung Hỏa Diệm",
+    "station": "blacksmith",
+    "inputs": [
+      { "itemId": "overlord_crown", "quantity": 1 },
+      { "itemId": "raw_iron_ore", "quantity": 15 },
+      { "itemId": "quartz_ore", "quantity": 5 }
+    ],
+    "output": { "itemId": "wpn_hellfire_bow", "quantity": 1 },
+    "goldCost": 300
+  },
+  {
+    "id": "rcp_wpn_tideweaver_staff",
+    "displayName": "Quyền Lực Biển Cả",
+    "station": "blacksmith",
+    "inputs": [
+      { "itemId": "leviathan_eye", "quantity": 1 },
+      { "itemId": "raw_iron_ore", "quantity": 15 },
+      { "itemId": "quartz_ore", "quantity": 5 }
+    ],
+    "output": { "itemId": "wpn_tideweaver_staff", "quantity": 1 },
+    "goldCost": 400
+  },
+  {
+    "id": "rcp_wpn_glacial_lance",
+    "displayName": "Kỷ Băng Hà",
+    "station": "blacksmith",
+    "inputs": [
+      { "itemId": "eternal_flame_heart", "quantity": 1 },
+      { "itemId": "raw_iron_ore", "quantity": 15 },
+      { "itemId": "quartz_ore", "quantity": 5 }
+    ],
+    "output": { "itemId": "wpn_glacial_lance", "quantity": 1 },
+    "goldCost": 500
+  },
+  {
+    "id": "rcp_arm_sage_cloak",
+    "displayName": "Áo Choàng Hiền Giả",
+    "station": "blacksmith",
+    "inputs": [
+      { "itemId": "quartz_ore", "quantity": 5 },
+      { "itemId": "crystal_dew", "quantity": 10 },
+      { "itemId": "golem_core", "quantity": 5 }
+    ],
+    "output": { "itemId": "arm_sage_cloak", "quantity": 1 },
+    "goldCost": 350
+  }
+]

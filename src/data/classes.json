@@ -1,0 +1,59 @@
+[
+  {
+    "id": "raito",
+    "displayName": "Raito",
+    "role": "Warrior",
+    "baseElement": "ice",
+    "weaponType": "sword",
+    "startingWeaponId": "wpn_iron_sword",
+    "skillIds": ["skill_ice_shard", "skill_frost_wave"],
+    "baseStats": {
+      "maxHp": 200,
+      "maxMana": 100,
+      "atk": 15,
+      "attackSpeed": 1.65,
+      "def": 150,
+      "speed": 10,
+      "critRate": 0.1,
+      "critDamage": 1.5
+    }
+  },
+  {
+    "id": "yuui",
+    "displayName": "Yuui",
+    "role": "Archer",
+    "baseElement": "fire",
+    "weaponType": "bow",
+    "startingWeaponId": "wpn_hunter_bow",
+    "skillIds": ["skill_fireball", "skill_flame_burst"],
+    "baseStats": {
+      "maxHp": 120,
+      "maxMana": 120,
+      "atk": 20,
+      "attackSpeed": 1.5,
+      "def": 70,
+      "speed": 9,
+      "critRate": 0.05,
+      "critDamage": 1.5
+    }
+  },
+  {
+    "id": "zakor",
+    "displayName": "Zakor",
+    "role": "Mage",
+    "baseElement": "water",
+    "weaponType": "staff",
+    "startingWeaponId": "wpn_academy_staff",
+    "skillIds": ["skill_aqua_slasher", "skill_whirlpool"],
+    "baseStats": {
+      "maxHp": 100,
+      "maxMana": 200,
+      "atk": 25,
+      "attackSpeed": 0.5,
+      "def": 60,
+      "speed": 8,
+      "critRate": 0.0,
+      "critDamage": 1.5
+    }
+  }
+]

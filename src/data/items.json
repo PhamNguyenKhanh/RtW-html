@@ -1,0 +1,56 @@
+[
+  { "id": "healing_herb", "displayName": "Cỏ Hồi Máu", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 5 },
+  { "id": "mana_mushroom", "displayName": "Nấm Ma Lực", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 8 },
+  { "id": "crystal_dew", "displayName": "Giọt Sương Thủy Tinh", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 10 },
+  { "id": "fire_grass", "displayName": "Cỏ Hỏa Diệm", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 15 },
+  { "id": "sea_lotus_seed", "displayName": "Hạt Sen Biển", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 18 },
+  { "id": "snow_edelweiss", "displayName": "Hoa Nhung Tuyết", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 25 },
+
+  { "id": "slime_essence", "displayName": "Tinh Chất Slime", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 8 },
+  { "id": "golem_core", "displayName": "Tinh Thạch Golem", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 40 },
+  { "id": "meteor_shard", "displayName": "Mảnh Thiên Thạch", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 20 },
+  { "id": "raw_iron_ore", "displayName": "Quặng Sắt Thô", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 10 },
+  { "id": "quartz_ore", "displayName": "Quặng Thạch Anh", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 20 },
+  { "id": "titanium_ore", "displayName": "Quặng Titan", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 35 },
+  { "id": "demon_bat_heart", "displayName": "Tim Dơi Quỷ", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 14 },
+  { "id": "amethyst", "displayName": "Thạch Anh Tím", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 25 },
+  { "id": "demon_fang", "displayName": "Nanh Ác Ma", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 22 },
+  { "id": "magic_paper", "displayName": "Giấy Ma Thuật", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 12 },
+  { "id": "wolf_horn", "displayName": "Sừng Ma Lang", "type": "material", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 20 },
+  { "id": "wolf_meat", "displayName": "Thịt Sói", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 10 },
+  { "id": "ice_bear_bile", "displayName": "Mật Gấu Băng", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 35 },
+  { "id": "monster_meat", "displayName": "Thịt Quái", "type": "material", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 12 },
+  { "id": "fire_crystal", "displayName": "Tinh Thể Hỏa", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 30 },
+  { "id": "water_crystal", "displayName": "Tinh Thể Thủy", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 30 },
+  { "id": "ice_crystal", "displayName": "Tinh Thể Băng", "type": "material", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 30 },
+
+  { "id": "gem_fire", "displayName": "Đá Hỏa Tinh", "type": "gem", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 50, "buyPrice": 150 },
+  { "id": "gem_water", "displayName": "Đá Thủy Tinh", "type": "gem", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 50, "buyPrice": 150 },
+  { "id": "gem_ice", "displayName": "Đá Băng Tinh", "type": "gem", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 50, "buyPrice": 150 },
+  { "id": "gem_lightning", "displayName": "Đá Lôi Tinh", "type": "gem", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 50, "buyPrice": 150 },
+  { "id": "gem_wind", "displayName": "Đá Phong Tinh", "type": "gem", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 50, "buyPrice": 150 },
+
+  { "id": "overlord_crown", "displayName": "Vương miện Chúa tể", "type": "material", "rarity": "legendary", "stackable": true, "maxStack": 99, "sellPrice": 200 },
+  { "id": "leviathan_eye", "displayName": "Mắt Leviathan", "type": "material", "rarity": "legendary", "stackable": true, "maxStack": 99, "sellPrice": 250 },
+  { "id": "eternal_flame_heart", "displayName": "Trái Tim Lửa Vĩnh Cửu", "type": "material", "rarity": "legendary", "stackable": true, "maxStack": 99, "sellPrice": 300 },
+
+  { "id": "rune_stone_1", "displayName": "Đá Khởi Nguyên I", "type": "rune", "rarity": "mythic", "stackable": false, "maxStack": 1, "sellPrice": 0 },
+  { "id": "rune_stone_2", "displayName": "Đá Khởi Nguyên II", "type": "rune", "rarity": "mythic", "stackable": false, "maxStack": 1, "sellPrice": 0 },
+  { "id": "rune_stone_3", "displayName": "Đá Khởi Nguyên III", "type": "rune", "rarity": "mythic", "stackable": false, "maxStack": 1, "sellPrice": 0 },
+
+  { "id": "potion_hp", "displayName": "Thuốc Hồi Máu", "type": "consumable", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 15, "buyPrice": 40 },
+  { "id": "potion_mp", "displayName": "Thuốc Hồi Mana", "type": "consumable", "rarity": "common", "stackable": true, "maxStack": 99, "sellPrice": 15, "buyPrice": 40 },
+  { "id": "potion_guard", "displayName": "Thuốc Vệ Sĩ", "type": "consumable", "rarity": "uncommon", "stackable": true, "maxStack": 99, "sellPrice": 25, "buyPrice": 70 },
+  { "id": "elixir_rebirth", "displayName": "Dược Thủy Tái Sinh", "type": "consumable", "rarity": "rare", "stackable": true, "maxStack": 99, "sellPrice": 100 },
+
+  { "id": "wpn_iron_sword", "displayName": "Kiếm Sắt Lính Mới", "type": "weapon", "rarity": "common", "stackable": false, "maxStack": 1, "sellPrice": 40 },
+  { "id": "wpn_academy_staff", "displayName": "Trượng Học Viện", "type": "weapon", "rarity": "common", "stackable": false, "maxStack": 1, "sellPrice": 40 },
+  { "id": "wpn_hunter_bow", "displayName": "Cung Thợ Săn", "type": "weapon", "rarity": "common", "stackable": false, "maxStack": 1, "sellPrice": 40 },
+  { "id": "wpn_glacial_lance", "displayName": "Kỷ Băng Hà", "type": "weapon", "rarity": "legendary", "stackable": false, "maxStack": 1, "sellPrice": 400 },
+  { "id": "wpn_tideweaver_staff", "displayName": "Quyền Lực Biển Cả", "type": "weapon", "rarity": "legendary", "stackable": false, "maxStack": 1, "sellPrice": 400 },
+  { "id": "wpn_hellfire_bow", "displayName": "Cung Hỏa Diệm", "type": "weapon", "rarity": "legendary", "stackable": false, "maxStack": 1, "sellPrice": 400 },
+
+  { "id": "arm_recruit_iron", "displayName": "Giáp Sắt Tân Binh", "type": "armor", "rarity": "common", "stackable": false, "maxStack": 1, "sellPrice": 35 },
+  { "id": "arm_sage_cloak", "displayName": "Áo Choàng Hiền Giả", "type": "armor", "rarity": "legendary", "stackable": false, "maxStack": 1, "sellPrice": 350 },
+  { "id": "arm_mythic", "displayName": "Giáp Thần Thoại", "type": "armor", "rarity": "mythic", "stackable": false, "maxStack": 1, "sellPrice": 800 }
+]

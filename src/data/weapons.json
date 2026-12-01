@@ -1,0 +1,8 @@
+[
+  { "id": "wpn_iron_sword", "itemId": "wpn_iron_sword", "displayName": "Kiếm Sắt Lính Mới", "weaponType": "sword", "baseAtk": 10, "socketSlots": 1 },
+  { "id": "wpn_academy_staff", "itemId": "wpn_academy_staff", "displayName": "Trượng Học Viện", "weaponType": "staff", "baseAtk": 12, "socketSlots": 1 },
+  { "id": "wpn_hunter_bow", "itemId": "wpn_hunter_bow", "displayName": "Cung Thợ Săn", "weaponType": "bow", "baseAtk": 11, "socketSlots": 1 },
+  { "id": "wpn_glacial_lance", "itemId": "wpn_glacial_lance", "displayName": "Kỷ Băng Hà", "weaponType": "sword", "baseAtk": 65, "socketSlots": 1 },
+  { "id": "wpn_tideweaver_staff", "itemId": "wpn_tideweaver_staff", "displayName": "Quyền Lực Biển Cả", "weaponType": "staff", "baseAtk": 75, "socketSlots": 1 },
+  { "id": "wpn_hellfire_bow", "itemId": "wpn_hellfire_bow", "displayName": "Cung Hỏa Diệm", "weaponType": "bow", "baseAtk": 70, "socketSlots": 1 }
+]

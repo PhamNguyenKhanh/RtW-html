@@ -1,0 +1,62 @@
+[
+  {
+    "id": "skill_ice_shard",
+    "classId": "raito",
+    "slot": "Q",
+    "displayName": "Băng Cốt Đoản Đao",
+    "element": "ice",
+    "manaCost": 20,
+    "cooldownSec": 2.5,
+    "powerMultiplier": 1.25
+  },
+  {
+    "id": "skill_frost_wave",
+    "classId": "raito",
+    "slot": "E",
+    "displayName": "Dải Băng Giá",
+    "element": "ice",
+    "manaCost": 50,
+    "cooldownSec": 9.0,
+    "powerMultiplier": 2.1
+  },
+  {
+    "id": "skill_fireball",
+    "classId": "yuui",
+    "slot": "Q",
+    "displayName": "Hỏa Đạn",
+    "element": "fire",
+    "manaCost": 20,
+    "cooldownSec": 2.0,
+    "powerMultiplier": 1.3
+  },
+  {
+    "id": "skill_flame_burst",
+    "classId": "yuui",
+    "slot": "E",
+    "displayName": "Vòng Lửa Thiêu Rụi",
+    "element": "fire",
+    "manaCost": 50,
+    "cooldownSec": 8.0,
+    "powerMultiplier": 2.2
+  },
+  {
+    "id": "skill_aqua_slasher",
+    "classId": "zakor",
+    "slot": "Q",
+    "displayName": "Lưỡi Đao Nước",
+    "element": "water",
+    "manaCost": 20,
+    "cooldownSec": 3.0,
+    "powerMultiplier": 1.35
+  },
+  {
+    "id": "skill_whirlpool",
+    "classId": "zakor",
+    "slot": "E",
+    "displayName": "Vòi Rồng Cuộn Tròn",
+    "element": "water",
+    "manaCost": 50,
+    "cooldownSec": 10.0,
+    "powerMultiplier": 2.0
+  }
+]

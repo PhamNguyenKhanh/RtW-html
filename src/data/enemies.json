@@ -1,0 +1,17 @@
+[
+  { "id": "pyro_slime", "displayName": "Slime Hỏa", "chapter": 1, "tier": "normal", "element": "fire", "hp": 80, "atk": 15, "def": 5, "moveSpeed": 70, "lootTableId": "loot_pyro_slime", "spriteKey": "enemy_pyro_slime" },
+  { "id": "demon_bat", "displayName": "Dơi Ác Ma", "chapter": 1, "tier": "normal", "element": "physical", "hp": 60, "atk": 20, "def": 2, "moveSpeed": 135, "lootTableId": "loot_demon_bat", "spriteKey": "enemy_demon_bat" },
+  { "id": "dark_sorcerer", "displayName": "Pháp Sĩ Bóng Tối", "chapter": 1, "tier": "normal", "element": "fire", "hp": 140, "atk": 40, "def": 8, "moveSpeed": 75, "lootTableId": "loot_dark_sorcerer", "spriteKey": "enemy_dark_sorcerer" },
+  { "id": "lesser_demon", "displayName": "Ác Ma Cấp Thấp", "chapter": 1, "tier": "normal", "element": "fire", "hp": 220, "atk": 38, "def": 18, "moveSpeed": 120, "lootTableId": "loot_lesser_demon", "spriteKey": "enemy_lesser_demon" },
+  { "id": "flame_elemental", "displayName": "Yêu Tinh Lửa", "chapter": 1, "tier": "elite", "element": "fire", "hp": 500, "atk": 65, "def": 20, "moveSpeed": 115, "lootTableId": "loot_flame_elemental", "spriteKey": "enemy_flame_elemental" },
+
+  { "id": "hydro_slime", "displayName": "Slime Thủy", "chapter": 2, "tier": "normal", "element": "water", "hp": 100, "atk": 10, "def": 8, "moveSpeed": 70, "lootTableId": "loot_hydro_slime", "spriteKey": "enemy_hydro_slime" },
+  { "id": "skeleton_swordsman", "displayName": "Cốt Sĩ Cầm Kiếm", "chapter": 2, "tier": "normal", "element": "physical", "hp": 180, "atk": 30, "def": 15, "moveSpeed": 95, "lootTableId": "loot_skeleton_swordsman", "spriteKey": "enemy_skeleton_swordsman" },
+  { "id": "skeleton_archer", "displayName": "Cốt Sĩ Cầm Cung", "chapter": 2, "tier": "normal", "element": "fire", "hp": 100, "atk": 32, "def": 5, "moveSpeed": 95, "lootTableId": "loot_skeleton_archer", "spriteKey": "enemy_skeleton_archer" },
+  { "id": "swamp_hydra", "displayName": "Mãng Xà Thủy Ngục", "chapter": 2, "tier": "elite", "element": "water", "hp": 750, "atk": 48, "def": 28, "moveSpeed": 75, "lootTableId": "loot_swamp_hydra", "spriteKey": "enemy_swamp_hydra" },
+
+  { "id": "cryo_slime", "displayName": "Slime Băng", "chapter": 3, "tier": "normal", "element": "ice", "hp": 120, "atk": 12, "def": 15, "moveSpeed": 70, "lootTableId": "loot_cryo_slime", "spriteKey": "enemy_cryo_slime" },
+  { "id": "frost_wolf", "displayName": "Sói Băng Giá", "chapter": 3, "tier": "normal", "element": "ice", "hp": 150, "atk": 28, "def": 10, "moveSpeed": 150, "lootTableId": "loot_frost_wolf", "spriteKey": "enemy_frost_wolf" },
+  { "id": "glacier_bear", "displayName": "Gấu Tuyết Vùng Cao", "chapter": 3, "tier": "normal", "element": "ice", "hp": 400, "atk": 45, "def": 30, "moveSpeed": 75, "lootTableId": "loot_glacier_bear", "spriteKey": "enemy_glacier_bear" },
+  { "id": "ancient_stone_golem", "displayName": "Golem Đá Cổ Đại", "chapter": 3, "tier": "elite", "element": "physical", "hp": 800, "atk": 60, "def": 50, "moveSpeed": 55, "lootTableId": "loot_ancient_stone_golem", "spriteKey": "enemy_ancient_stone_golem" }
+]

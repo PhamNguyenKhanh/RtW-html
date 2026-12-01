@@ -1,0 +1,49 @@
+[
+  {
+    "id": "boss_malakor",
+    "displayName": "Malakor — Sách Ác Ma Thấu Linh",
+    "chapter": 1,
+    "element": "fire",
+    "hp": 25000,
+    "atk": 250,
+    "def": 60,
+    "phases": [
+      { "phase": 1, "hpThresholdRatio": 1.0 },
+      { "phase": 2, "hpThresholdRatio": 0.6, "summonEnemyIds": ["lesser_demon", "skeleton_swordsman"], "notes": "+50% Magic RES" },
+      { "phase": 3, "hpThresholdRatio": 0.3, "notes": "Enrage" }
+    ],
+    "lootTableId": "loot_boss_malakor",
+    "spriteKey": "boss_malakor"
+  },
+  {
+    "id": "boss_oceanus",
+    "displayName": "Oceanus — Cổ Long Biển Sâu",
+    "chapter": 2,
+    "element": "water",
+    "hp": 18000,
+    "atk": 200,
+    "def": 70,
+    "phases": [
+      { "phase": 1, "hpThresholdRatio": 1.0 },
+      { "phase": 2, "hpThresholdRatio": 0.5, "notes": "Flooded arena & tsunami every 10s" }
+    ],
+    "lootTableId": "loot_boss_oceanus",
+    "spriteKey": "boss_oceanus"
+  },
+  {
+    "id": "boss_glacial_colossus",
+    "displayName": "Glacial Colossus — Thượng Cổ Golem Băng",
+    "chapter": 3,
+    "element": "ice",
+    "hp": 15000,
+    "atk": 180,
+    "def": 80,
+    "phases": [
+      { "phase": 1, "hpThresholdRatio": 1.0 },
+      { "phase": 2, "hpThresholdRatio": 0.75, "notes": "+2000 Ice Shield, Blizzard, Laser x2" },
+      { "phase": 3, "hpThresholdRatio": 0.5, "notes": "+2000 Stone Shield, Fire Immune 12s, Laser x3" }
+    ],
+    "lootTableId": "loot_boss_glacial_colossus",
+    "spriteKey": "boss_glacial_colossus"
+  }
+]
